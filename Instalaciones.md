@@ -6,4 +6,4 @@ npm Installl
 
 yarn Installa
 
-3.Ejecutar  '''npm start'''
+3.Ejecutar  ```npm start```
